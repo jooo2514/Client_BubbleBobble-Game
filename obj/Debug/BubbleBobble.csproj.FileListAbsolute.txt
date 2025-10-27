@@ -1,0 +1,17 @@
+C:\Users\joo\Desktop\BubbleBobble\bin\Debug\BubbleBobble.exe.config
+C:\Users\joo\Desktop\BubbleBobble\bin\Debug\BubbleBobble.exe
+C:\Users\joo\Desktop\BubbleBobble\bin\Debug\BubbleBobble.pdb
+C:\Users\joo\Desktop\BubbleBobble\bin\Debug\Newtonsoft.Json.dll
+C:\Users\joo\Desktop\BubbleBobble\bin\Debug\Newtonsoft.Json.xml
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBobble.csproj.AssemblyReference.cache
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBobble.Properties.Resources.resources
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBobble.csproj.GenerateResource.cache
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBobble.csproj.CoreCompileInputs.cache
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBo.413EA37A.Up2Date
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBobble.exe
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBobble.pdb
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBobble.exe.config
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBobble.Form1.resources
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBobble.Stage1Layout.resources
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBobble.Stage2Layout.resources
+C:\Users\joo\Desktop\BubbleBobble\obj\Debug\BubbleBobble.Stage3Layout.resources

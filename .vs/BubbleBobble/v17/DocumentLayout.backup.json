@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joo\\Desktop\\BubbleBobble\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|C:\\Users\\joo\\Desktop\\BubbleBobble\\gameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|solutionrelative:gameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|C:\\Users\\joo\\Desktop\\BubbleBobble\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|c:\\users\\joo\\desktop\\bubblebobble\\gamescene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|solutionrelative:gamescene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|C:\\Users\\joo\\Desktop\\BubbleBobble\\rankingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|solutionrelative:rankingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|C:\\Users\\joo\\Desktop\\BubbleBobble\\netclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|solutionrelative:netclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|C:\\Users\\joo\\Desktop\\BubbleBobble\\nicknamedialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|solutionrelative:nicknamedialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|C:\\Users\\joo\\Desktop\\BubbleBobble\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CE2BE-2FB0-40B1-B91D-EF2835FD7D43}|BubbleBobble.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 337,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\joo\\Desktop\\BubbleBobble\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\joo\\Desktop\\BubbleBobble\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:55:12.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NicknameDialog.cs",
+              "DocumentMoniker": "C:\\Users\\joo\\Desktop\\BubbleBobble\\NicknameDialog.cs",
+              "RelativeDocumentMoniker": "NicknameDialog.cs",
+              "ToolTip": "C:\\Users\\joo\\Desktop\\BubbleBobble\\NicknameDialog.cs",
+              "RelativeToolTip": "NicknameDialog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T06:23:43.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameForm.cs",
+              "DocumentMoniker": "C:\\Users\\joo\\Desktop\\BubbleBobble\\GameForm.cs",
+              "RelativeDocumentMoniker": "GameForm.cs",
+              "ToolTip": "C:\\Users\\joo\\Desktop\\BubbleBobble\\GameForm.cs",
+              "RelativeToolTip": "GameForm.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwCYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:42:31.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\joo\\Desktop\\BubbleBobble\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\joo\\Desktop\\BubbleBobble\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T06:23:02.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameScene.cs",
+              "DocumentMoniker": "C:\\Users\\joo\\Desktop\\BubbleBobble\\GameScene.cs",
+              "RelativeDocumentMoniker": "GameScene.cs",
+              "ToolTip": "C:\\Users\\joo\\Desktop\\BubbleBobble\\GameScene.cs",
+              "RelativeToolTip": "GameScene.cs",
+              "ViewState": "AgIAAAQDAAAAAAAAAAAswD0DAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T07:06:45.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NetClient.cs",
+              "DocumentMoniker": "C:\\Users\\joo\\Desktop\\BubbleBobble\\NetClient.cs",
+              "RelativeDocumentMoniker": "NetClient.cs",
+              "ToolTip": "C:\\Users\\joo\\Desktop\\BubbleBobble\\NetClient.cs",
+              "RelativeToolTip": "NetClient.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAUwA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T06:23:30.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RankingForm.cs",
+              "DocumentMoniker": "C:\\Users\\joo\\Desktop\\BubbleBobble\\RankingForm.cs",
+              "RelativeDocumentMoniker": "RankingForm.cs",
+              "ToolTip": "C:\\Users\\joo\\Desktop\\BubbleBobble\\RankingForm.cs",
+              "RelativeToolTip": "RankingForm.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T06:29:27.721Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
